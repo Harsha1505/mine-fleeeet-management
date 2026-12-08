@@ -1,0 +1,6 @@
+{
+  "name": "StrataOps — Mining Fleet Optimization & Operational Intelligence",
+  "description": "IoT-integrated open-pit limestone mining fleet monitoring, 3D isometric haulage visualization, KPI analytics, and rule-based operational decision support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
